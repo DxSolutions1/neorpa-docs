@@ -43,7 +43,6 @@ URL을 브라우저로 열고, 그 브라우저를 대상으로 하는 자식 �
 
 | 속성 | 방향 | 타입 | 설명 |
 |------|------|------|------|
-| 브라우저 타입 <small>`BrowserType`</small> | 입력 | `string` | 동작에 사용할 브라우저 종류(Chrome, Edge 등). |
 | 셀렉터 <small>`Selector`</small> | 입력 | `string` | 동작 대상 UI 요소를 식별하는 셀렉터. |
 | 타임아웃 <small>`Timeout`</small> | 입력 | `int` | 대상을 찾기까지 대기할 최대 시간(밀리초). |
 | 오류 무시 <small>`ContinueOnError`</small> | 입력 | `bool` | 이 액티비티에서 오류가 발생해도 워크플로를 멈추지 않고 계속 진행할지 여부(true/false). |
